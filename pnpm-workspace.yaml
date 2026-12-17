@@ -22,6 +22,8 @@ overrides:
   "cross-spawn@^7.0.0": "^7.1.0"
   "systeminformation@^5.0.0": ">=5.33.16"
   "zod@^4.0.0": ">=4.6.6"
+  "semver@^6": "^6.3.2"
+  "semver@^7": "^7.8.6"
 onlyBuiltDependencies:
   - sharp
   - unrs-resolver
